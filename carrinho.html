@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa Burger | Meu carrinho</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="index.html">
+            
+            <span>BRASA <strong>BURGER</strong><small>O sabor que pega fogo</small></span>
+        </a>
+
+        <nav class="navegacao" aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="cardapio.html">Cardápio</a>
+            <a href="localizacao.html">Localização</a>
+        </nav>
+
+        <a class="link-carrinho ativo" href="carrinho.html">
+            Carrinho <span class="contador-carrinho">0</span>
+        </a>
+    </header>
+
+    <main class="pagina-carrinho">
+        <section class="titulo-pagina">
+            <p class="etiqueta">REVISE SEU PEDIDO</p>
+            <h1>Meu carrinho</h1>
+            <p>Altere quantidades, escolha adicionais e deixe observações para cada produto.</p>
+        </section>
+
+        <section class="carrinho-layout">
+            <section class="itens-pedido">
+                <header class="cabecalho-carrinho">
+                    <h2>Seus produtos</h2>
+                    <a href="cardapio.html">← Continuar comprando</a>
+                </header>
+                <section id="itens-carrinho">
+                    <p class="carrinho-vazio">Carregando seu carrinho...</p>
+                </section>
+            </section>
+
+            <aside class="checkout">
+                <h2>Finalizar pedido</h2>
+
+                <form id="form-finalizar">
+                    <label class="campo">
+                        Nome completo
+                        <input type="text" id="nome" placeholder="Digite seu nome" required>
+                    </label>
+
+                    <label class="campo">
+                        WhatsApp
+                        <input type="tel" id="telefone" placeholder="(11) 99999-9999" required>
+                    </label>
+
+                    <fieldset class="grupo-escolha">
+                        <legend>Como deseja receber?</legend>
+                        <label><input type="radio" name="recebimento" value="Entrega" checked> Entrega</label>
+                        <label><input type="radio" name="recebimento" value="Retirada no local"> Retirar no local</label>
+                    </fieldset>
+
+                    <section id="dados-entrega">
+                        <label class="campo">
+                            Endereço completo
+                            <input type="text" id="endereco" placeholder="Rua, número, bairro e complemento">
+                        </label>
+                        <label class="campo">
+                            Ponto de referência
+                            <input type="text" id="referencia" placeholder="Ex.: perto da praça">
+                        </label>
+                    </section>
+
+                    <fieldset class="grupo-escolha">
+                        <legend>Forma de pagamento</legend>
+                        <label><input type="radio" name="pagamento" value="Pix" checked> Pix</label>
+                        <label><input type="radio" name="pagamento" value="Cartão de crédito"> Crédito</label>
+                        <label><input type="radio" name="pagamento" value="Cartão de débito"> Débito</label>
+                        <label><input type="radio" name="pagamento" value="Dinheiro"> Dinheiro</label>
+                    </fieldset>
+
+                    <label class="campo" id="campo-troco" hidden>
+                        Troco para quanto?
+                        <input type="number" id="troco" min="0" step="0.01" placeholder="Ex.: 50,00">
+                    </label>
+
+                    <section class="valores-pedido">
+                        <p>Subtotal <strong id="subtotal">R$ 0,00</strong></p>
+                        <p>Adicionais <strong id="total-adicionais">R$ 0,00</strong></p>
+                        <p class="valor-total">Total <strong id="total">R$ 0,00</strong></p>
+                    </section>
+
+                    <button class="botao botao-finalizar" type="submit">Enviar pedido pelo WhatsApp ↗</button>
+                    <p class="aviso-checkout">
+                        O pedido será enviado para confirmação pelo WhatsApp. O pagamento não é processado diretamente neste site.
+                    </p>
+                </form>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <a class="logo" href="index.html">
+            
+            <span>BRASA <strong>BURGER</strong><small>O sabor que pega fogo</small></span>
+        </a>
+        <small>© 2026 Brasa Burger. Todos os direitos reservados.</small>
+    </footer>
+</body>
+</html>
