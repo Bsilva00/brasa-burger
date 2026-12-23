@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasa Burger | Acompanhamentos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <a class="logo" href="index.html">
+            
+            <span>BRASA <strong>BURGER</strong><small>O sabor que pega fogo</small></span>
+        </a>
+
+        <nav class="navegacao" aria-label="Menu principal">
+            <a href="index.html">Início</a>
+            <a href="cardapio.html">Hambúrgueres</a>
+            <a class="ativo" href="acompanhamentos.html">Acompanhamentos</a>
+            <a href="bebidas.html">Bebidas</a>
+            <a href="combos.html">Combos</a>
+            <a href="doces.html">Doces</a>
+            <a href="kids.html">Kids</a>
+            <a href="cupons.html">Cupons</a>
+            <a href="localizacao.html">Localização</a>
+        </nav>
+
+        <a class="link-carrinho" href="carrinho.html">
+            Carrinho <span class="contador-carrinho">0</span>
+        </a>
+    </header>
+
+    <main>
+        <section class="titulo-pagina">
+            <h1>Acompanhamentos</h1>
+        </section>
+        <section class="catalogo" id="acompanhamentos">
+            <header class="cabecalho-categoria">
+                <section>
+                    <p class="etiqueta">PARA ACOMPANHAR</p>
+                    <h2>Acompanhamentos</h2>
+                </section>
+            </header>
+
+            <section class="grade-produtos">
+                <article class="produto produto-menor">
+                    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=85"
+                         alt="Batata frita">
+                    <section class="produto-info">
+                        <h3>Batata Frita</h3>
+                        <p>Batatas crocantes.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 12,00</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="batata-frita">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="batata-frita">Comprar agora</button>
+                    </section>
+                </article>
+
+                <article class="produto produto-menor">
+                    <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=800&q=85"
+                         alt="Batata com cheddar e bacon">
+                    <section class="produto-info">
+                        <h3>Batata Cheddar e Bacon</h3>
+                        <p>Batata frita com cheddar cremoso e bacon.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 19,90</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="batata-cheddar">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="batata-cheddar">Comprar agora</button>
+                    </section>
+                </article>
+                <article class="produto produto-menor">
+                    <span class="produto-emoji" aria-hidden="true">🧅</span>
+                    <section class="produto-info">
+                        <h3>Onion Rings</h3>
+                        <p>Anéis de cebola empanados e crocantes.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 16,90</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="onion-rings">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="onion-rings">Comprar agora</button>
+                    </section>
+                </article>
+                <article class="produto produto-menor">
+                    <span class="produto-emoji" aria-hidden="true">🌽</span>
+                    <section class="produto-info">
+                        <h3>Polenta Frita</h3>
+                        <p>Palitos de polenta dourados por fora, macios por dentro.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 14,00</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="polenta-frita">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="polenta-frita">Comprar agora</button>
+                    </section>
+                </article>
+                <article class="produto produto-menor">
+                    <span class="produto-emoji" aria-hidden="true">🍠</span>
+                    <section class="produto-info">
+                        <h3>Mandioca Frita</h3>
+                        <p>Mandioca sequinha e crocante.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 15,00</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="mandioca-frita">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="mandioca-frita">Comprar agora</button>
+                    </section>
+                </article>
+                <article class="produto produto-menor">
+                    <span class="produto-emoji" aria-hidden="true">🍗</span>
+                    <section class="produto-info">
+                        <h3>Nuggets</h3>
+                        <p>Nuggets de frango crocantes.</p>
+                        <footer class="produto-rodape">
+                            <strong>R$ 17,90</strong>
+                            <button class="botao botao-adicionar" type="button"
+                                data-add-product data-id="nuggets">Adicionar +</button>
+                        </footer>
+                        <button class="botao-secundario comprar-agora" type="button"
+                            data-buy-now data-id="nuggets">Comprar agora</button>
+                    </section>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <a class="logo" href="index.html">
+            
+            <span>BRASA <strong>BURGER</strong><small>O sabor que pega fogo</small></span>
+        </a>
+        <p>Seu pedido, do seu jeito.</p>
+        <small>Fotos ilustrativas: Wikipédia / Wikimedia Commons.</small>
+        <small>© 2026 Brasa Burger. Todos os direitos reservados.</small>
+    </footer>
+</body>
+</html>
